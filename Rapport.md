@@ -1,5 +1,6 @@
 # Rapport du Projet : Simulation de Championnat de Formule 1
 
+Fait par AKTAMIROV Khasan
 ---
 
 ## Introduction
